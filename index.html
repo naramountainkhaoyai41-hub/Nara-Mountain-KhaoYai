@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nara Mountain KhaoYai</title>
+<link rel="icon" href="https://i.ibb.co/3YRYYrn4/1935-C1-A0-DA3-B-45-B8-8-E44-875-A59-B612-B7.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+Thai:wght@500;600;700&family=Figtree:wght@700;800&family=Noto+Sans:wght@300;400;500;600&family=Noto+Sans+Thai:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4EFE7;--card:#FFFCF7;--ink:#2A241D;--mute:#85786A;--line:#E4DACB;--g:#3E3A2F;--g2:#6B6F4E;--gold:#9A6B43;--gold-ink:#fff;--hot:#A6452F;--ok:#5E7A4A;
+--serif:"Cormorant Garamond","Noto Serif Thai",Georgia,serif;--sans:"Noto Sans","Noto Sans Thai",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1A1713;--card:#24201B;--ink:#EFE7DA;--mute:#A89A87;--line:#3A332A;--g:#D9CBB2;--g2:#7E845C;--gold:#A8774C}}
+:root[data-theme="dark"]{--bg:#1A1713;--card:#24201B;--ink:#EFE7DA;--mute:#A89A87;--line:#3A332A;--g:#D9CBB2;--g2:#7E845C;--gold:#A8774C}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.75 var(--sans);letter-spacing:.01em}
+b,strong{font-weight:600}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header{position:absolute;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:18px 20px;max-width:1080px;margin:auto;color:#F4EFE7}
+.logo{font:600 22px var(--serif);letter-spacing:.06em;display:flex;align-items:center;gap:12px}
+.lg{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.hlogo{display:block;width:clamp(170px,30vw,240px);height:auto;margin:0 auto 18px;border-radius:50%;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.logo,.link{white-space:nowrap}
+@media(max-width:480px){.logo{font-size:18px;gap:8px}.lg{width:38px;height:38px}.link{padding:6px 10px;font-size:13px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0}
+.link{background:transparent;border:1px solid rgba(244,239,231,.45);color:#F4EFE7;border-radius:4px;padding:6px 16px;cursor:pointer;font-size:14px;letter-spacing:.04em}
+.link:hover{background:rgba(244,239,231,.12)}
+.hero{position:relative;background:linear-gradient(165deg,rgba(42,36,29,.78) 0%,rgba(42,36,29,.62) 55%,rgba(42,36,29,.5) 100%),var(--hero,url("https://i.ibb.co/qwyRxBY/IMG-6414.jpg")) center/cover no-repeat,#2A241D;color:#F4EFE7;padding:130px 20px 150px;overflow:hidden;text-align:center}
+.hero svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:160px}
+.hero>div{position:relative;max-width:1080px;margin:auto}
+.ey{font-size:12px;letter-spacing:.4em;text-transform:uppercase;opacity:.75;margin:0}
+.hero h1{font:500 clamp(42px,8vw,80px)/1.05 var(--serif);letter-spacing:.02em;margin:14px 0 0}
+.hero h1 small{display:block;font:400 clamp(13px,2.2vw,16px) var(--sans);letter-spacing:.6em;margin-top:14px;opacity:.85}
+.hero p{margin:22px auto 0;max-width:32em;opacity:.88;font-size:17px}
+.rule{width:56px;height:1px;background:rgba(244,239,231,.5);margin:22px auto 0}
+.search{max-width:1080px;margin:-70px auto 0;background:var(--card);border-radius:6px;padding:20px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:14px;box-shadow:0 18px 40px rgba(42,36,29,.14);position:relative;z-index:3;border:1px solid var(--line)}
+.search label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.search input,.search select{width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.btn{background:var(--gold);color:var(--gold-ink);border:0;border-radius:4px;font-weight:500;letter-spacing:.06em;padding:12px 26px;cursor:pointer;align-self:end}
+.btn:hover{filter:brightness(1.08)}.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.g{background:var(--g2);color:#fff}
+.err{color:var(--hot);font-size:14px;min-height:22px;max-width:1080px;margin:6px auto 0;padding:0 20px}
+main{max-width:1080px;margin:8px auto 60px;padding:0 20px}
+h2.s{font:500 36px/1.2 var(--serif);margin:44px 0 6px;letter-spacing:.01em}
+.sub{color:var(--mute);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.pic{position:relative;aspect-ratio:3/2;padding:0;display:block}
+.pic b{position:absolute;top:12px;left:12px;font:500 12px var(--sans);letter-spacing:.08em;background:rgba(28,24,19,.55);color:#F4EFE7;border-radius:3px;padding:2px 10px}
+.cb{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{margin:0;font:600 28px/1.2 var(--serif)}
+.meta{color:var(--mute);font-size:14px}
+.rooms{display:flex;gap:6px;flex-wrap:wrap}
+.rooms i{font-style:normal;font-size:13px;border:1px solid var(--line);border-radius:3px;padding:0 10px;background:var(--bg)}
+.rooms i.x{text-decoration:line-through;opacity:.45}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:end;gap:10px;padding-top:14px;border-top:1px solid var(--line)}
+.price{font:800 24px/1.1 "Figtree","Noto Sans",system-ui,sans-serif;letter-spacing:-.01em;color:var(--ink);font-variant-numeric:tabular-nums}
+.price small{font:400 13px "Noto Sans Thai",sans-serif;color:var(--mute);letter-spacing:0;margin-left:2px}
+.small{font-size:13px;color:var(--mute)}.left{font-size:13px;font-weight:500;color:var(--ok)}.left.no{color:var(--hot)}
+dialog{border:0;border-radius:8px;padding:0;width:min(560px,94vw);max-height:92vh;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(20,17,13,.6)}
+.dh{padding:18px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
+.dh h2{margin:0;font:600 26px var(--serif)}.x{background:none;border:0;font-size:28px;cursor:pointer;line-height:1;color:var(--mute)}
+.db{padding:18px 22px}
+.pick{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.pick label{border:1px solid var(--line);border-radius:4px;padding:6px 16px;cursor:pointer;font-weight:500}
+.pick label:has(input:checked){border-color:var(--g2);background:color-mix(in srgb,var(--g2) 14%,transparent)}
+.pick input{position:absolute;opacity:0}.pick label:has(input:focus-visible){outline:2px solid var(--gold)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.full{grid-column:1/-1}
+.form label{font-size:13px;color:var(--mute)}.form input,.form textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.sum{background:var(--bg);border-radius:4px;padding:12px 14px;margin-bottom:8px}
+.sum p{display:flex;justify-content:space-between;margin:2px 0;gap:10px}
+.sum .t{font-weight:600;font-size:18px;border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+.ok{text-align:center}.code{font:800 36px/1.2 "Figtree","Noto Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--g2);letter-spacing:.12em}
+.bk{border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.bk button{background:none;border:1px solid var(--hot);color:var(--hot);border-radius:4px;padding:4px 12px;cursor:pointer}
+.step{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:14px}
+.sc{display:flex;align-items:center;gap:12px}.sc output{min-width:24px;text-align:center;font-weight:600;font-size:18px}
+.sc button{width:36px;height:36px;border-radius:50%;border:1px solid var(--g2);background:var(--card);font-size:20px;cursor:pointer;line-height:1}
+.sc button:disabled{opacity:.35;cursor:not-allowed}
+.qr{width:240px;height:240px;margin:12px auto;border:1px dashed var(--line);border-radius:6px;display:flex;align-items:center;justify-content:center;padding:10px;color:#85786A;font-size:14px;background:#fff}
+.qr img{max-width:100%;max-height:100%}
+.search>div{min-width:0}
+.search input,.search select{min-width:0;max-width:100%;height:46px;font-size:16px;-webkit-appearance:none;appearance:none;text-align:left;display:block}
+.search input::-webkit-date-and-time-value{text-align:left;margin:0}
+.search select{background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 18px) 20px,calc(100% - 13px) 20px;background-size:5px 5px;background-repeat:no-repeat;padding-right:32px}
+.th{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px 4px 0}
+.th button{position:relative;aspect-ratio:4/3;padding:0;border:0;border-radius:3px;overflow:hidden;cursor:pointer;background:var(--line)}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.5);color:#fff;font-weight:600}
+.pic .em{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:64px;opacity:.9}
+.sl{position:relative;z-index:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;height:100%;scrollbar-width:none}
+.sl::-webkit-scrollbar{display:none}.s{flex:0 0 100%;scroll-snap-align:center;height:100%}
+.s img{width:100%;height:100%;object-fit:cover;display:block}
+.pic>b{z-index:2}
+.nv{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,252,247,.92);color:#2A241D;font-size:20px;line-height:1;cursor:pointer}
+.nv.zm{top:8px;right:8px;transform:none;width:32px;height:32px;font-size:16px}
+.nv.l{left:8px}.nv.r{right:8px}
+.ct{position:absolute;right:8px;bottom:8px;z-index:2;font:500 12px var(--sans);background:rgba(0,0,0,.55);color:#fff;border-radius:3px;padding:0 8px}
+.pic.nop .nv,.pic.nop .ct{display:none}
+#lb{width:min(98vw,calc(96vh*3/2));aspect-ratio:3/2;max-height:none;background:#000;color:#fff;padding:0;border-radius:6px;overflow:hidden}
+#lb img{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;object-fit:contain}
+#lb .x{position:absolute;top:6px;right:10px;z-index:3;color:#fff;font-size:30px}
+.promo{font-size:14px;font-weight:500;color:var(--ink);background:color-mix(in srgb,var(--gold) 12%,transparent);border-left:2px solid var(--gold);border-radius:0 4px 4px 0;padding:6px 12px;margin:4px 0}
+.pill{font-size:12px;background:color-mix(in srgb,var(--gold) 22%,transparent);border-radius:3px;padding:0 8px}
+.addr{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:28px}
+.addr svg{display:block;width:100%;height:100%;min-height:200px}
+.addr .at{padding:18px 22px}.addr h3{margin:0 0 6px;font:600 26px var(--serif)}.addr .btn{display:inline-block;text-decoration:none;margin-top:12px}
+.am{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin-top:28px}
+.al{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 18px}
+.al li{display:flex;align-items:flex-start;gap:10px;font-weight:400}
+.al li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;border:1px solid var(--g2);color:var(--g2);font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;margin-top:3px}
+@media(max-width:820px){.al{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.al{grid-template-columns:1fr}}
+.memo{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin:10px 0;text-align:left;font-size:14px}
+.memo b{display:block;font-size:16px;margin:2px 0 6px}.memo button{border:1px solid var(--g2);background:none;color:var(--g2);border-radius:4px;padding:2px 12px;cursor:pointer}
+@media(max-width:820px){.addr{grid-template-columns:1fr}}
+@media(max-width:820px){.search{grid-template-columns:repeat(2,minmax(0,1fr));margin:-70px 12px 0}.search>div:nth-child(3){grid-column:1/-1}.search .btn{grid-column:1/-1}.grid{grid-template-columns:1fr}}
+.cu{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:5;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.cu-b{background:#3E3A2F;color:#F4EFE7;border:0;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:500;letter-spacing:.04em;cursor:pointer;box-shadow:0 8px 20px rgba(42,36,29,.3)}
+#ctd{width:min(400px,92vw);border-radius:10px;overflow:visible}
+.ctb{position:relative;padding:36px 28px 30px;text-align:center}
+.ctx{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;background:var(--bg);color:var(--mute);border:0;font-size:30px;line-height:1;cursor:pointer}
+.cti{width:78px;height:78px;border-radius:50%;background:var(--bg);margin:6px auto 18px;display:flex;align-items:center;justify-content:center}
+.ctb h2{margin:0;font:600 28px var(--serif)}
+.cts{margin:6px 0 26px;color:var(--mute);font-size:15px}
+.ctl{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;border-radius:8px;padding:14px 20px;margin-top:14px;font-weight:600;font-size:17px;text-align:left}
+.ctl span{flex:1}.ctl svg{flex:none}
+.ctl i{width:0;height:0;border-left:9px solid #fff;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.ctl-l{background:#06C755}.ctl-f{background:#1877F2}
+.ctl:hover{filter:brightness(1.05)}
+.rw{position:relative}
+.rsel{width:100%;height:46px;display:flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);font-weight:500;font-size:16px;cursor:pointer}
+.rsel svg{transition:transform .15s}.rsel[aria-expanded=true] svg{transform:rotate(180deg)}
+.act{display:flex;flex-direction:column;gap:10px;align-items:stretch;min-width:132px}
+.act .btn{align-self:stretch}
+.rmenu{position:absolute;left:0;right:0;bottom:calc(100% + 8px);z-index:6;list-style:none;margin:0;padding:6px 0;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 32px rgba(42,36,29,.22)}
+.rmenu[hidden]{display:none}
+.rmenu li{position:relative;text-align:center;padding:10px 16px 10px 36px;font-weight:500;font-size:16px;cursor:pointer}
+.rmenu li:hover{background:var(--bg)}
+.rmenu li[aria-selected=true]{color:var(--gold)}
+.rmenu li[aria-selected=true]::before{content:"✓";position:absolute;left:20px;top:50%;transform:translateY(-50%)}
+.pick label:has(input:disabled){opacity:.45;cursor:not-allowed}
+.pb{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;text-decoration:none;border-radius:6px;padding:14px 16px;margin-top:10px;font-weight:600;font-size:16px;line-height:1.3}
+.pb1{background:var(--bg);border:1px solid var(--line);color:var(--ink)}
+.pb2{background:color-mix(in srgb,#1877F2 12%,var(--card));border:1px solid color-mix(in srgb,#1877F2 40%,transparent);color:#1877F2}
+:root[data-theme="dark"] .pb2{color:#7DB4FF}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pb2{color:#7DB4FF}}
+.pb:hover{filter:brightness(1.05)}
+.pb{cursor:pointer}
+.pb2w{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pb2w[hidden]{display:none}.pb2w .pb{margin-top:10px;border:0;color:#fff}
+.pbl{background:#06C755}.pbf{background:#1877F2}
+.rcp{margin-top:16px;padding:12px 14px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}.rcp b{display:block;font-size:16px}
+@media(max-width:360px){.pb2w{grid-template-columns:1fr}}.pb[hidden],.slipc[hidden]{display:none}
+.pb3{background:var(--g2);color:#fff;border:0;font-size:17px}
+.slipc{display:flex;align-items:center;gap:14px;margin-top:10px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;text-align:left}
+.slipc img{width:68px;height:68px;object-fit:cover;border-radius:4px;background:#fff;flex:none}
+.slipc>div{min-width:0;flex:1}
+.slipc b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slipx{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--mute);font-size:20px;line-height:1;cursor:pointer}
+#slipE{min-height:18px;margin-top:6px}
+.pdot{width:14px;height:14px;border-radius:50%;background:var(--gold);flex:none}
+#phh{margin-top:2px}
+dialog.fs{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.fs .dh{position:sticky;top:0;background:var(--card);z-index:2}
+.fs .db{max-width:640px;margin:auto}
+.fs .qr{width:min(92vw,52vh);height:min(92vw,52vh);border-style:solid}
+.cdb{font-size:14px;background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:6px;padding:10px 14px;margin-bottom:6px;font-weight:500}
+.cdb b{display:block;font:800 44px/1.2 "Figtree","Noto Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}
+.cdb .small,.ok .small{font-size:12px}
+.cdb.low{background:color-mix(in srgb,var(--hot) 18%,transparent)}.cdb.low b{color:var(--hot)}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:pop .18s ease-out}@keyframes pop{from{transform:translateY(10px);opacity:0}}}
+</style>
+</head>
+<body>
+<header><div class="logo"><img class="lg" src="https://i.ibb.co/3YRYYrn4/1935-C1-A0-DA3-B-45-B8-8-E44-875-A59-B612-B7.png" alt="">Nara Mountain</div><button class="link" id="myBk">การจองของฉัน</button></header>
+<section class="hero">
+<div><img class="hlogo" src="https://i.ibb.co/3YRYYrn4/1935-C1-A0-DA3-B-45-B8-8-E44-875-A59-B612-B7.png" alt="โลโก้ Nara Mountain KhaoYai Resort &amp; Holiday" width="240" height="240"><p class="ey">Khao Yai · Thailand</p><h1>Nara Mountain<small>KHAO YAI</small></h1><div class="rule"></div><p>บ้านพักและรถบ้านท่ามกลางขุนเขาเขาใหญ่ ราคาสำหรับ 2 ท่าน พร้อมอาหารเช้าและหมูกระทะ เลือกวันที่เข้าพักแล้วดูห้องว่างได้ทันที</p></div>
+<svg viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160V100L120 40l100 60 130-80 140 95 120-65 150 75 130-85 160 85 110-55 140 65V160z" fill="#1E1A15" opacity=".35"/><path d="M0 160V128l150-52 120 52 160-72 140 62 170-62 150 72 140-42 170 52V160z" fill="var(--bg)"/></svg>
+</section>
+
+<form class="search" onsubmit="return false">
+  <div><label for="ci">เช็คอิน</label><input type="date" id="ci"></div>
+  <div><label for="co">เช็คเอาท์</label><input type="date" id="co"></div>
+  <div><label for="gu">ผู้เข้าพัก</label><select id="gu"></select></div>
+  <button class="btn" id="go">ดูห้องว่าง</button>
+</form>
+<div class="err" id="serr" role="alert"></div>
+
+<main>
+  <h2 class="s">ห้องพักของเรา</h2>
+  <p class="sub" id="sub"></p>
+  <div class="grid" id="grid"></div>
+  <section class="am" aria-labelledby="amh"><h2 class="s" id="amh" style="margin-top:0">บริการและสิ่งอำนวยความสะดวก</h2>
+  <ul class="al"><li>ฟรีอาหารเช้า</li><li>ฟรีหมูกระทะ 1 ชุด 🐷</li><li>ชุดกาแฟดริป ☕️</li><li>ตู้เย็น</li><li>เครื่องทำน้ำอุ่น</li><li>ผ้าเช็ดตัว + ผ้าเช็ดหน้า</li><li>น้ำดื่ม</li><li>สบู่ - แชมพู</li><li>แอร์ + Wi-Fi</li></ul></section>
+  <section class="addr" aria-label="ที่ตั้งรีสอร์ท">
+<svg viewBox="0 0 520 260" role="img" aria-label="ภาพประกอบ ขุนเขาเขาใหญ่"><rect width="520" height="260" fill="#E9E1D3"/><path d="M0 205L90 120l70 55 110-115 95 95 70-50 85 90V260H0z" fill="#C2B395"/><path d="M0 232l120-58 95 40 125-72 105 62 75-28V260H0z" fill="#6B6F4E"/>
+<g transform="translate(300,150)"><path d="M0 0C-14-18-16-30-16-38a16 16 0 1 1 32 0c0 8-2 20-16 38z" fill="#9A6B43"/><circle cy="-38" r="6" fill="#F4EFE7"/></g>
+<text x="26" y="48" font-size="22" fill="#3E3A2F" font-family="Cormorant Garamond,serif" font-weight="600">Nara Mountain · Khao Yai</text>
+<text x="500" y="250" font-size="10" fill="#F4EFE7" text-anchor="end" font-family="Noto Sans Thai,sans-serif">ภาพประกอบตำแหน่ง</text></svg>
+<div class="at"><h3>ที่ตั้งรีสอร์ท</h3><div>📍 111/2 ตำบลหมูสี อำเภอปากช่อง นครราชสีมา 30130</div><a class="btn" id="mapA" target="_blank" rel="noopener">เปิดใน Google Maps</a></div></section>
+</main>
+<div class="cu" id="cu"><button type="button" class="cu-b" id="cub" aria-haspopup="dialog">💬 ติดต่อเรา</button></div>
+<dialog id="ctd" aria-labelledby="ctt"><div class="ctb">
+<button type="button" class="ctx" id="ctx" aria-label="ปิด">×</button>
+<div class="cti"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#6B6F4E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="6" rx="1.6" fill="#6B6F4E"/><rect x="17" y="14" width="4" height="6" rx="1.6" fill="#6B6F4E"/></svg></div>
+<h2 id="ctt">ช่องทางการติดต่อ</h2>
+<p class="cts">สอบถามข้อมูลเพิ่มเติมหรือสำรองห้องพักกับแอดมิน</p>
+<a class="ctl ctl-l" aria-label="LINE" id="lineA" target="_blank" rel="noopener"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3C9.7 3 3 8.4 3 15.1c0 6 5.3 11 12.5 11.9.5.1 1.2.4 1.3.8.1.4.1 1 0 1.4l-.2 1.3c-.1.4-.3 1.5 1.3.8s8.6-5.1 11.7-8.7c2.1-2.3 3.4-4.7 3.4-7.5C31 8.4 26.3 3 18 3z" fill="#fff"/><text x="18" y="18.5" font-size="8.2" font-weight="800" text-anchor="middle" fill="#06C755" font-family="Arial,sans-serif">LINE</text></svg><span>LINE</span><i aria-hidden="true"></i></a>
+<a class="ctl ctl-f" aria-label="Facebook" id="fbA" target="_blank" rel="noopener"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M22.2 36V23.2h4.3l.7-5h-5v-3.2c0-1.4.5-2.4 2.5-2.4h2.6V8.2c-.5-.1-2-.2-3.8-.2-3.8 0-6.3 2.3-6.3 6.5v3.7H12.9v5h4.3V36z" fill="#1877F2"/></svg><span>Facebook</span><i aria-hidden="true"></i></a>
+</div></dialog>
+<dialog id="dlg"><div id="dc"></div></dialog>
+<dialog id="lb" aria-label="รูปขนาดเต็ม"><button class="x" id="lbx" aria-label="ปิด">×</button><img id="lbi" alt=""><button type="button" class="nv l" id="lbp" aria-label="รูปก่อนหน้า">‹</button><button type="button" class="nv r" id="lbn" aria-label="รูปถัดไป">›</button><span class="ct" id="lbc"></span></dialog>
+
+<script>
+/* ===== ตั้งค่ารีสอร์ท (แก้ตรงนี้) ===== */
+const PROMO="ฟรีอาหารเช้า + หมูกระทะ 1 ชุด 🐷";
+const T=[
+{id:1,n:"Type 1",e:"🏠",u:"ห้อง",rooms:["02","03","04"],cap:2,ex:2,p:2650,g:"#6B6F4E,#B8895B",promo:PROMO},
+{id:2,n:"Type 2",e:"🏡",u:"ห้อง",rooms:["05"],cap:2,ex:2,p:3250,g:"#4A4234,#8C7A5B",promo:PROMO},
+{id:3,n:"Type 2 · Zone 2",e:"🏡",u:"ห้อง",rooms:["06","07","08","09"],cap:2,ex:2,p:3250,g:"#3E3A2F,#9A6B43",promo:PROMO},
+{id:4,n:"Type 3 · รถบ้าน",e:"🚎",u:"คัน",rooms:["รถบ้าน"],cap:2,ex:1,p:2650,g:"#7A5C43,#C9A97A",desc:"ที่พักแบบรถบ้าน (Motorhome)",promo:PROMO}
+];
+const EXTRA=600; /* ค่าเสริมต่อท่าน ต่อคืน */
+/* ===== รูปภาพ ===== 
+   IMG_BASE = ที่อยู่โฟลเดอร์รูป (ลิงก์ตรง) เปลี่ยนที่เดียวรูปทั้งหมดเปลี่ยนตาม
+   เช่น "https://raw.githubusercontent.com/ชื่อ-GitHub/ชื่อ-repo/main/images/"
+   หรือถ้าวางโฟลเดอร์ images ไว้ข้าง index.html ใช้ "images/" ตามเดิม
+   อยากใช้ลิงก์เต็มของรูปไหน (เช่น i.ibb.co) ก็พิมพ์ลิงก์ https://... แทนชื่อไฟล์ได้เลย */
+const IMG_BASE="images/";
+const IMG_FILES={
+1:["https://i.ibb.co/LDdznXrx/IMG-8307.jpg","https://i.ibb.co/YFPPWcdP/IMG-8308.jpg","https://i.ibb.co/cK8QH6hn/IMG-8304.jpg","https://i.ibb.co/RG89mFLM/IMG-8303.jpg","https://i.ibb.co/LX5kWZcy/IMG-8306.jpg","https://i.ibb.co/HDWp0J7h/IMG-8305.jpg"],
+2:["https://i.ibb.co/KzLyB7hZ/ai-repair-25691129192641027.jpg","https://i.ibb.co/mCbDt7Pb/ai-repair-25691129192611502.jpg","https://i.ibb.co/vvMmBDxW/ai-repair-25691129192654526.jpg","https://i.ibb.co/6ccRv36C/ai-repair-20261129195116219.jpg","https://i.ibb.co/LXWK3h8p/ai-repair-20261129195229967.jpg","https://i.ibb.co/SDjqH50K/ai-repair-20261129195143425.jpg"],
+3:["https://i.ibb.co/27ZwdC3M/IMG-8285.jpg","https://i.ibb.co/hxsZRDtf/IMG-8314.jpg","https://i.ibb.co/RkGJ6sMz/IMG-8313.jpg","https://i.ibb.co/MD0F0mTC/IMG-8310.jpg","https://i.ibb.co/ccQD3Hpw/IMG-8287.jpg","https://i.ibb.co/1fDDP3C2/IMG-8286.jpg","https://i.ibb.co/9HVN7F3w/IMG-8318.jpg"],
+4:["https://i.ibb.co/99kWDfBG/IMG-8293.jpg","https://i.ibb.co/4RD1kk2v/IMG-8301.jpg","https://i.ibb.co/JjmF4HYx/IMG-8300.jpg","https://i.ibb.co/rGT0qnKP/IMG-8296.jpg","https://i.ibb.co/DDt4vdY2/IMG-8298.jpg","https://i.ibb.co/gFL7LBFB/IMG-8294.jpg","https://i.ibb.co/rRZGsPN3/IMG-8295.jpg"]};
+const imgU=f=>/^https?:/.test(f)?f:IMG_BASE+f;
+const IMG=Object.fromEntries(Object.entries(IMG_FILES).map(([k,v])=>[k,v.map(imgU)]));
+document.documentElement.style.setProperty("--hero",`url("${imgU("https://i.ibb.co/qwyRxBY/IMG-6414.jpg")}")`);
+document.querySelectorAll("[data-i]").forEach(e=>{e.src=imgU(e.dataset.i)});
+const QR_SRC="https://i.ibb.co/F4ysJWLw/IMG-7272.jpg"; /* ตรวจสอบ: เปลี่ยนเป็นรูป QR รับเงินของ Nara Mountain */
+const LINE_URL="https://lin.ee/yzUADVs";
+const FB_URL="https://www.facebook.com/profile.php?id=61551488679204";
+const MAP_URL="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("Nara Mountain KhaoYai 111/2 ตำบลหมูสี อำเภอปากช่อง นครราชสีมา 30130"); /* เปลี่ยนเป็นลิงก์ปักหมุดของรีสอร์ท */
+const ACCT={bank:"",name:"",no:""}; /* ชื่อธนาคาร / ชื่อบัญชี / เลขบัญชี (ไม่บังคับ) */
+/* ===================================== */
+
+const $=s=>document.querySelector(s),dlg=$("#dlg");
+const fmt=n=>Math.round(n).toLocaleString("th-TH");
+const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+let lbT=1,lbI=0;
+function lbShow(){const a=IMG[lbT]||[];if(!a.length)return;lbI=(lbI+a.length)%a.length;document.getElementById("lbi").src=a[lbI];document.getElementById("lbc").textContent=(lbI+1)+"/"+a.length}
+function lbOpen(t,i){if(!(IMG[t]||[]).length)return;lbT=t;lbI=i;lbShow();document.getElementById("lb").showModal()}
+function qrBad(i){i.parentNode.innerHTML='<a href="'+QR_SRC+'" target="_blank" rel="noopener">เปิดรูป QR Code ในแท็บใหม่</a>'}
+function copyBk(c,b){const k=load().find(x=>x.code===c);if(!k)return;
+  const t=`รหัสการจอง: ${k.code}\nห้อง: ${k.room} (${k.type})\nเช็คอิน: ${ds(k.ci)}\nเช็คเอาท์: ${ds(k.co)}`;
+  const ok=()=>{b.textContent="คัดลอกแล้ว"};
+  const fb=()=>{const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(_){}a.remove()};
+  try{navigator.clipboard.writeText(t).then(ok,fb)}catch(_){fb()}}
+function copyQuiet(c){const k=load().find(x=>x.code===c);if(!k)return;
+  const t=`Nara Mountain KhaoYai\nรหัสการจอง: ${k.code}\nห้อง: ${k.room} (${k.type})\nเช็คอิน: ${ds(k.ci)}\nเช็คเอาท์: ${ds(k.co)}\nยอดชำระ: ฿${fmt(k.tot)}\nชื่อ: ${k.nm}`;
+  try{navigator.clipboard.writeText(t)}catch(_){}}
+function imgBad(i){const p=i.closest(".pic");i.closest(".s").remove();if(!p.querySelector(".sl img"))p.classList.add("nop")}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ds=s=>new Date(s+"T00:00:00").toLocaleDateString("th-TH",{day:"numeric",month:"short",year:"numeric"});
+const nts=()=>Math.round((new Date($("#co").value)-new Date($("#ci").value))/864e5);
+const HOLD=20*60*1000;let tmr=null,slip=null,slipU=null;
+const KEY="nara_bk1";
+const load=()=>{try{const a=JSON.parse(localStorage.getItem(KEY)||"[]"),n=Date.now(),f=a.filter(k=>!k.exp||k.exp>n);if(f.length!==a.length)localStorage.setItem(KEY,JSON.stringify(f));return f}catch(_){return[]}};
+const save=a=>{try{localStorage.setItem(KEY,JSON.stringify(a))}catch(_){}};
+const free=(r,ci,co,B)=>!B.some(b=>String(b.room).split(", ").includes(r)&&ci<b.co&&co>b.ci);
+let cur=null;const RNT={};T.forEach(t=>RNT[t.id]=1);
+
+for(let i=1;i<=6;i++)$("#gu").add(new Option(i+" ท่าน",i));$("#gu").value=2;
+const now=new Date();$("#ci").min=iso(now);$("#co").min=iso(new Date(now.getTime()+864e5));
+$("#ci").value=iso(new Date(now.getTime()+3*864e5));$("#co").value=iso(new Date(now.getTime()+4*864e5));
+
+function ok(){const ci=$("#ci").value,co=$("#co").value;
+  const m=!ci||!co?"เลือกวันเช็คอินและเช็คเอาท์ให้ครบก่อนดูห้องว่าง":ci<iso(new Date())?"ไม่สามารถเลือกวันเช็คอินที่ผ่านมาแล้ว":nts()<1?"วันเช็คเอาท์ต้องหลังวันเช็คอินอย่างน้อย 1 คืน":"";
+  $("#serr").textContent=m;return !m}
+
+function render(){
+  if(!ok()){$("#grid").innerHTML="";$("#sub").textContent="แก้วันเข้าพักด้านบนเพื่อดูห้องว่าง";return}
+  const ci=$("#ci").value,co=$("#co").value,n=nts(),g=+$("#gu").value,B=load();
+  $("#sub").textContent=`${ds(ci)} – ${ds(co)} · ${n} คืน · ${g} ท่าน`;
+  $("#grid").innerHTML=T.map(t=>{
+    const im=IMG[t.id]||[],N=RNT[t.id],av=t.rooms.filter(r=>free(r,ci,co,B)),fit=g<=N*(t.cap+t.ex),can=fit&&av.length>=N,xb=Math.max(0,g-N*t.cap);
+    const st=!fit?`<div class="left no">รองรับสูงสุด ${N*(t.cap+t.ex)} ท่าน</div>`:av.length>=N?`<div class="left">ว่าง ${av.length} จาก ${t.rooms.length} ${t.u}</div>`:av.length?`<div class="left no">เหลือเพียง ${av.length} ${t.u} ไม่พอสำหรับ ${N} ${t.u}</div>`:`<div class="left no">เต็มในวันที่เลือก</div>`;
+    return `<article class="card"><div class="pic${im.length?"":" nop"}" style="background:linear-gradient(135deg,${t.g})">${im.length?`<div class="sl" tabindex="0" aria-label="รูปห้อง ${t.n}">${im.map((u,i)=>`<div class="s"><img src="${u}" alt="${t.n} รูปที่ ${i+1}" ${i?'loading="lazy"':""} onerror="imgBad(this)"></div>`).join("")}</div>`:""}
+    <b>${t.rooms.length} ${t.u}</b><button type="button" class="nv l" aria-label="รูปก่อนหน้า">‹</button><button type="button" class="nv r" aria-label="รูปถัดไป">›</button><button type="button" class="nv zm" aria-label="ดูรูปขนาดเต็ม">⤢</button><span class="ct">1/${im.length}</span></div>
+    ${im.length?`<div class="th">${im.slice(0,4).map((u,i)=>`<button type="button" aria-label="ดูรูปที่ ${i+1}"><img src="${u}" alt="" loading="lazy" onerror="this.parentNode.remove()">${i===3&&im.length>4?`<span>+${im.length-4}</span>`:""}</button>`).join("")}</div>`:""}
+    <div class="cb"><h3>${t.n}</h3>
+    <div class="meta">👤 พักได้ ${t.cap}–${t.cap+t.ex} ท่าน · ราคาสำหรับ ${t.cap} ท่าน</div>
+    <div class="rooms" aria-label="หมายเลขห้อง">${t.rooms.map(r=>`<i class="${av.includes(r)?"":"x"}">${r}</i>`).join("")}</div>
+    ${t.desc?`<div class="small">${t.desc}</div>`:""}<div class="promo">🎁 ${t.promo}</div><div class="small">เสริมท่านละ ฿${EXTRA} / คืน</div>${xb?`<div class="small">ต้องเสริม ${xb} ท่าน สำหรับ ${g} ท่าน</div>`:""}
+    <div class="foot"><div><div class="price">THB ${fmt(t.p)}<small>/คืน</small></div><div class="small">${N>1?N+" "+t.u+" · ":""}รวม THB ${fmt(t.p*n*N)}</div>${st}</div>
+    <div class="act">${t.rooms.length>1?`<div class="rw"><button type="button" class="rsel" data-rs="${t.id}" aria-haspopup="listbox" aria-expanded="false" aria-label="จำนวนห้องที่ต้องการจอง ${t.n}"><span>${N} ${t.u}</span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 4h10L7 10z" fill="currentColor"/></svg></button><ul class="rmenu" role="listbox" hidden>${t.rooms.map((_,i)=>`<li role="option" tabindex="0" data-rt="${t.id}" data-v="${i+1}" aria-selected="${i+1===N}">${i+1} ${t.u}</li>`).join("")}</ul></div>`:""}<button class="btn" data-t="${t.id}" ${can?"":"disabled"}>จองห้องนี้</button></div></div></div></article>`}).join("");
+  document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>book(+b.dataset.t));
+  document.querySelectorAll(".pic").forEach((p,ti)=>{const sl=p.querySelector(".sl");if(!sl)return;const ct=p.querySelector(".ct"),n=sl.children.length;
+    p.querySelector(".l").onclick=()=>sl.scrollBy({left:-sl.clientWidth,behavior:"smooth"});
+    p.querySelector(".r").onclick=()=>sl.scrollBy({left:sl.clientWidth,behavior:"smooth"});
+    const th=p.parentNode.querySelector(".th");if(th)th.querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{if(i===3&&n>4)lbOpen(T[ti].id,3);else sl.scrollTo({left:i*sl.clientWidth,behavior:"smooth"})});
+    sl.style.cursor="pointer";sl.title="แตะด้านขวาเพื่อดูรูปถัดไป แตะด้านซ้ายเพื่อย้อนกลับ";
+    sl.onclick=e=>{const r=sl.getBoundingClientRect(),i=Math.round(sl.scrollLeft/sl.clientWidth),k=(e.clientX-r.left>=r.width/2?i+1:i-1+n)%n;sl.scrollTo({left:k*sl.clientWidth,behavior:"smooth"})};
+    p.querySelector(".zm").onclick=()=>lbOpen(T[ti].id,Math.round(sl.scrollLeft/sl.clientWidth));
+    sl.onscroll=()=>{ct.textContent=(Math.round(sl.scrollLeft/sl.clientWidth)+1)+"/"+n}});
+}
+
+function book(id){
+  if(!ok())return;
+  cur=T.find(t=>t.id===id);const ci=$("#ci").value,co=$("#co").value,n=nts(),g=+$("#gu").value;
+  const N=RNT[id],B=load(),av=cur.rooms.filter(r=>free(r,ci,co,B)),minX=Math.max(0,g-N*cur.cap);let xb=minX;
+  $("#dc").innerHTML=`<div class="dh"><div><h2>${cur.n}</h2><div class="small">${ds(ci)} – ${ds(co)} (${n} คืน) · ${g} ท่าน${N>1?` · ${N} ${cur.u}`:""}</div></div><button class="x" aria-label="ปิด" onclick="dlg.close()">×</button></div>
+  <form class="db" id="bf" novalidate><b>${cur.u==="คัน"?"ที่พัก":"เลือกหมายเลขห้อง"}${N>1?` (เลือก ${N} ${cur.u})`:""}</b>
+  <div class="pick" role="radiogroup">${av.map((r,i)=>`<label><input type="${N>1?"checkbox":"radio"}" name="rm" value="${r}" ${i<N?"checked":""} ${N>1&&i>=N?"disabled":""}>${r}</label>`).join("")}</div>
+  <div class="promo">🎁 ${cur.promo}</div><div class="step"><div><b>ผู้เข้าพักเสริม</b><div class="small">฿${EXTRA} / ท่าน / คืน · เสริมได้สูงสุด ${N*cur.ex} ท่าน</div></div>
+  <div class="sc"><button type="button" id="mn" aria-label="ลดผู้เข้าพักเสริม">−</button><output id="xn">0</output><button type="button" id="pl" aria-label="เพิ่มผู้เข้าพักเสริม">+</button></div></div>
+  <div class="form"><div class="full"><label for="nm">ชื่อ-นามสกุลผู้เข้าพัก</label><input id="nm" autocomplete="name"></div>
+  <div><label for="ph">เบอร์โทร (10 หลัก)</label><input id="ph" type="tel" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" autocomplete="tel"><div class="small" id="phh">กรอกเบอร์โทร 10 หลัก (0/10)</div></div>
+  <div><label for="em">อีเมล (ไม่บังคับ)</label><input id="em" type="email" autocomplete="email"></div>
+  <div class="full"><label for="rq">คำขอพิเศษ</label><textarea id="rq" rows="2"></textarea></div></div>
+  <div class="sum" id="sm"></div>
+  <div class="err" id="ferr" style="padding:0;margin:0 0 8px"></div>
+  <button class="btn g" id="sb" style="width:100%" type="submit" disabled>ยืนยันการจองและชำระเงิน</button></form>`;
+  dlg.classList.remove("fs");clearInterval(tmr);
+  const pe=$("#ph"),sb=$("#sb"),phh=$("#phh");
+  const chk=()=>{pe.value=pe.value.replace(/\D/g,"").slice(0,10);const l=pe.value.length;sb.disabled=l!==10;phh.textContent=l===10?"✓ เบอร์โทรครบ 10 หลัก":`กรอกเบอร์โทร 10 หลัก (${l}/10)`;phh.style.color=l===10?"var(--ok)":""};
+  pe.oninput=chk;chk();
+  const up=()=>{const xt=EXTRA*xb*n,tot=cur.p*n*N+xt;$("#xn").textContent=xb;$("#mn").disabled=xb<=minX;$("#pl").disabled=xb>=N*cur.ex;
+    $("#sm").innerHTML=`<p><span>฿${fmt(cur.p)} × ${n} คืน${N>1?` × ${N} ${cur.u}`:""}</span><span>฿${fmt(cur.p*n*N)}</span></p>${xb?`<p><span>เสริม ${xb} ท่าน × ${n} คืน</span><span>฿${fmt(xt)}</span></p>`:""}<p class="t"><span>ยอดชำระที่พักรวม</span><span>฿${fmt(tot)}</span></p><p class="small"><span>มีค่าประกัน 1,000 บาท ต่อห้อง</span></p>`;return tot};
+  up();$("#mn").onclick=()=>{xb--;up()};$("#pl").onclick=()=>{xb++;up()};
+  if(N>1){const cbs=[...document.querySelectorAll("[name=rm]")];cbs.forEach(c=>c.onchange=()=>{const k=cbs.filter(x=>x.checked).length;cbs.forEach(x=>{if(!x.checked)x.disabled=k>=N})})}
+  $("#bf").onsubmit=e=>{e.preventDefault();
+    const nm=$("#nm").value.trim(),ph=$("#ph").value.trim(),em=$("#em").value.trim();
+    if(!ok())return $("#ferr").textContent="วันเข้าพักไม่ถูกต้อง ปิดหน้านี้แล้วแก้วันที่ก่อน";
+    if(!nm)return $("#ferr").textContent="กรอกชื่อ-นามสกุลผู้เข้าพัก";
+    if(!/^\d{10}$/.test(ph))return $("#ferr").textContent="เบอร์โทรต้องมี 10 หลักเท่านั้น (ตัวเลขเท่านั้น)";
+    if(em&&!/^\S+@\S+\.\S+$/.test(em))return $("#ferr").textContent="อีเมลไม่ถูกต้อง ตัวอย่าง: name@email.com";
+    const rs=[...document.querySelectorAll("[name=rm]:checked")].map(x=>x.value),all=load();
+    if(rs.length!==N)return $("#ferr").textContent=`เลือกให้ครบ ${N} ${cur.u}`;
+    if(!rs.every(r=>free(r,ci,co,all))){$("#ferr").textContent="ห้องนี้เพิ่งถูกจอง เลือกห้องอื่น";return}
+    const k={code:"NR"+Math.random().toString(36).slice(2,7).toUpperCase(),room:rs.join(", "),rn:N,type:cur.n,ci,co,n,g,nm,ph,rq:$("#rq").value.trim(),tot:up(),xb,exp:Date.now()+HOLD};
+    all.unshift(k);save(all);render();pay(k)};
+  dlg.showModal();
+}
+
+function expire(k){
+  clearInterval(tmr);save(load().filter(x=>x.code!==k.code));render();
+  $("#dc").innerHTML=`<div class="dh"><h2>หมดเวลาชำระเงิน</h2><button class="x" aria-label="ปิด" onclick="dlg.close()">×</button></div>
+  <div class="db ok"><p>การจอง <b>${k.code}</b> หมดเวลา 20 นาทีแล้ว ระบบปล่อยห้องคืนเรียบร้อย<br>กรุณาเลือกห้องและจองใหม่อีกครั้ง</p><button class="btn g" onclick="dlg.close()">ปิด</button></div>`;
+}
+function pay(k){
+  if(!k)return mine();
+  clearInterval(tmr);if(slipU)URL.revokeObjectURL(slipU);slip=slipU=null;dlg.classList.add("fs");
+  $("#dc").innerHTML=`<div class="dh"><h2>ชำระเงินเต็มจำนวน</h2><button class="x" aria-label="ปิด" onclick="dlg.close()">×</button></div>
+  <div class="db ok">${k.exp?`<div class="cdb" id="cdb">กรุณาชำระเงินภายในเวลา<b id="cd">20:00</b><div class="small">ห้องจะถูกล็อกให้ 20 นาที หากไม่ชำระ การจองจะถูกยกเลิกอัตโนมัติ เพื่อป้องกันการจองซ้ำกับลูกค้าท่านอื่น</div></div>`:""}<div class="small">รหัสการจอง</div><div class="code">${k.code}</div><button type="button" class="btn g" style="margin:6px 0" onclick="copyBk('${k.code}',this)">คัดลอกรหัสการจอง</button>
+  <p><b>${k.type} · ${k.room}</b><br>${ds(k.ci)} – ${ds(k.co)} (${k.n} คืน)<br>${esc(k.nm)} · ${k.g} ท่าน${k.rn>1?` · ${k.rn} ห้อง`:""}${k.xb?` · เสริม ${k.xb} ท่าน`:""}</p>
+  <div class="small">ยอดที่ต้องชำระ</div><div class="price">THB ${fmt(k.tot)}</div>
+  <div class="memo">ตอนโอนเงิน กรุณาระบุบันทึกช่วยจำว่า<b id="memoT">ผู้จองรายใหม่ ${esc(k.nm)}</b><button type="button" onclick="try{navigator.clipboard.writeText(document.getElementById('memoT').textContent);this.textContent='คัดลอกแล้ว'}catch(_){}">คัดลอก</button></div>
+  <div class="qr">${QR_SRC?`<img src="${QR_SRC}" alt="QR Code ชำระเงินของ Nara Mountain KhaoYai" onerror="qrBad(this)">`:"พื้นที่วางรูป QR Code ของรีสอร์ท"}</div>
+  <button type="button" class="pb pb1" id="slipB"><span class="pdot" aria-hidden="true"></span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#9A6B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.6"/></svg>แนบสลิปการโอนเงิน</button>
+  <input type="file" id="slipF" accept="image/*" hidden>
+  <div class="slipc" id="slipC" hidden><img id="slipI" alt="ตัวอย่างสลิปที่แนบ"><div><b id="slipN"></b><span class="small">แนบสลิปแล้ว · เลือกส่งทาง LINE หรือ Facebook</span></div><button type="button" class="slipx" id="slipX" aria-label="ลบรูปสลิป">×</button></div>
+  <div class="pb2w" id="slipS" hidden><button type="button" class="pb pbl" data-to="line"><svg width="24" height="24" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3C9.7 3 3 8.4 3 15.1c0 6 5.3 11 12.5 11.9.5.1 1.2.4 1.3.8.1.4.1 1 0 1.4l-.2 1.3c-.1.4-.3 1.5 1.3.8s8.6-5.1 11.7-8.7c2.1-2.3 3.4-4.7 3.4-7.5C31 8.4 26.3 3 18 3z" fill="#fff"/></svg>ส่งสลิปทาง LINE</button><button type="button" class="pb pbf" data-to="fb"><svg width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M22.2 36V23.2h4.3l.7-5h-5v-3.2c0-1.4.5-2.4 2.5-2.4h2.6V8.2c-.5-.1-2-.2-3.8-.2-3.8 0-6.3 2.3-6.3 6.5v3.7H12.9v5h4.3V36z" fill="#1877F2"/></svg>ส่งสลิปทาง Facebook</button></div>
+  <div class="small" id="slipE" role="status"></div>
+  <div class="rcp"><b>แจ้งพนักงานเพื่อรับใบเสร็จ</b><div class="small">ส่งรหัสการจองและสลิปให้พนักงานทางช่องทางที่สะดวก</div><div class="pb2w"><a class="pb pbl" href="${LINE_URL}" target="_blank" rel="noopener" onclick="copyQuiet('${k.code}')"><svg width="24" height="24" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 3C9.7 3 3 8.4 3 15.1c0 6 5.3 11 12.5 11.9.5.1 1.2.4 1.3.8.1.4.1 1 0 1.4l-.2 1.3c-.1.4-.3 1.5 1.3.8s8.6-5.1 11.7-8.7c2.1-2.3 3.4-4.7 3.4-7.5C31 8.4 26.3 3 18 3z" fill="#fff"/></svg>LINE</a><a class="pb pbf" href="${FB_URL}" target="_blank" rel="noopener" onclick="copyQuiet('${k.code}')"><svg width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M22.2 36V23.2h4.3l.7-5h-5v-3.2c0-1.4.5-2.4 2.5-2.4h2.6V8.2c-.5-.1-2-.2-3.8-.2-3.8 0-6.3 2.3-6.3 6.5v3.7H12.9v5h4.3V36z" fill="#1877F2"/></svg>Facebook</a></div></div>
+  ${ACCT.no?`<p class="small">${esc(ACCT.bank)} · ${esc(ACCT.name)} · ${esc(ACCT.no)}</p>`:""}
+  <p class="small">มีค่าประกัน 1,000 บาท ต่อห้อง</p><p class="small">สแกน QR Code เพื่อชำระเต็มจำนวน แล้วกด "แนบสลิปการโอนเงิน" เพื่อส่งสลิปให้รีสอร์ทยืนยันทาง LINE หรือ Facebook</p>
+  <button class="btn g" onclick="dlg.close()">ปิด</button></div>`;
+  const sF=$("#slipF"),sC=$("#slipC"),sS=$("#slipS"),sE=$("#slipE");
+  const sErr=(m,ok)=>{sE.style.color=ok?"var(--ok)":"var(--hot)";sE.textContent=m};
+  const sClear=()=>{if(slipU)URL.revokeObjectURL(slipU);slip=slipU=null;sF.value="";sC.hidden=true;sS.hidden=true};
+  $("#slipB").onclick=()=>sF.click();
+  $("#slipX").onclick=()=>{sClear();sErr("")};
+  sF.onchange=()=>{const f=sF.files[0];sErr("");if(!f)return;
+    if(!/^image\//.test(f.type)){sF.value="";return sErr("กรุณาเลือกไฟล์รูปภาพเท่านั้น")}
+    if(f.size>10*1024*1024){sF.value="";return sErr("ไฟล์ใหญ่เกิน 10 MB")}
+    if(slipU)URL.revokeObjectURL(slipU);slip=f;slipU=URL.createObjectURL(f);
+    $("#slipI").src=slipU;$("#slipN").textContent=f.name;sC.hidden=false;sS.hidden=false};
+  sS.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(!slip)return;copyQuiet(k.code);const L=b.dataset.to==="line";
+    window.open(L?LINE_URL:FB_URL,"_blank","noopener");
+    sErr(`เปิด ${L?"LINE":"Facebook"} แล้ว กดแนบรูปสลิปในแชท และวางรหัสการจองที่คัดลอกไว้ได้เลย`,true)});
+  if(k.exp){const tick=()=>{const r=Math.max(0,Math.ceil((k.exp-Date.now())/1000)),e=$("#cd");
+    if(e)e.textContent=String(Math.floor(r/60)).padStart(2,"0")+":"+String(r%60).padStart(2,"0");
+    if(r<=180&&$("#cdb"))$("#cdb").classList.add("low");
+    if(r<=0)expire(k)};tick();tmr=setInterval(tick,1000)}
+  if(!dlg.open)dlg.showModal();
+}
+
+function mine(){const a=load();dlg.classList.remove("fs");clearInterval(tmr);
+  $("#dc").innerHTML=`<div class="dh"><h2>การจองของฉัน</h2><button class="x" aria-label="ปิด" onclick="dlg.close()">×</button></div><div class="db">
+  ${a.length?a.map(k=>`<div class="bk"><div><b>${k.type} · ${k.room}</b> <span class="pill">รอชำระเงิน</span><br><span class="small">${k.code} · ${ds(k.ci)} – ${ds(k.co)} · ฿${fmt(k.tot)}${k.exp?` · เหลือ ~${Math.max(1,Math.ceil((k.exp-Date.now())/6e4))} นาที`:""}</span></div><div style="display:flex;gap:6px"><button data-q="${k.code}" style="border-color:var(--g2);color:var(--g2)">QR ชำระเงิน</button><button data-c="${k.code}">ยกเลิก</button></div></div>`).join(""):'<p class="small">ยังไม่มีการจอง เลือกวันที่แล้วกด "จองห้องนี้" ได้เลย</p>'}</div>`;
+  document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{save(load().filter(k=>k.code!==b.dataset.c));render();mine()});
+  document.querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>pay(load().find(k=>k.code===b.dataset.q)));
+  if(!dlg.open)dlg.showModal();
+}
+
+$("#mapA").href=MAP_URL;$("#lineA").href=LINE_URL;$("#fbA").href=FB_URL;
+$("#myBk").onclick=mine;$("#go").onclick=render;
+const bump=()=>{const d=new Date($("#ci").value+"T00:00:00");d.setDate(d.getDate()+1);const m=iso(d);$("#co").min=m;if(!$("#co").value||$("#co").value<m)$("#co").value=m};
+$("#ci").onchange=()=>{if($("#ci").value)bump();render()};
+["co","gu"].forEach(i=>$("#"+i).onchange=render);
+const lb=document.getElementById("lb");
+document.getElementById("lbx").onclick=()=>lb.close();
+document.getElementById("lbp").onclick=()=>{lbI--;lbShow()};
+document.getElementById("lbn").onclick=()=>{lbI++;lbShow()};
+const lbImg=document.getElementById("lbi");let tx=0;
+lbImg.style.cursor="pointer";
+lbImg.onclick=e=>{const r=lbImg.getBoundingClientRect();lbI+=(e.clientX-r.left<r.width/2)?-1:1;lbShow()};
+lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>40){lbI+=d<0?1:-1;lbShow()}},{passive:true});
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){lbI--;lbShow()}else if(e.key==="ArrowRight"){lbI++;lbShow()}});
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close()});
+dlg.addEventListener("click",e=>{if(e.target===dlg&&!dlg.classList.contains("fs"))dlg.close()});
+dlg.addEventListener("close",()=>{clearInterval(tmr);if(slipU){URL.revokeObjectURL(slipU);slipU=slip=null}dlg.classList.remove("fs");render()});
+const rClose=()=>document.querySelectorAll(".rmenu").forEach(m=>{m.hidden=true;m.previousElementSibling.setAttribute("aria-expanded","false")});
+const rPick=li=>{RNT[+li.dataset.rt]=+li.dataset.v;render()};
+$("#grid").addEventListener("click",e=>{
+  const b=e.target.closest(".rsel");
+  if(b){const m=b.nextElementSibling,was=!m.hidden;rClose();if(!was){m.hidden=false;b.setAttribute("aria-expanded","true")}return}
+  const li=e.target.closest(".rmenu li");if(li)rPick(li)});
+$("#grid").addEventListener("keydown",e=>{const li=e.target.closest(".rmenu li");if(li&&(e.key==="Enter"||e.key===" ")){e.preventDefault();rPick(li)}});
+document.addEventListener("click",e=>{if(!e.target.closest(".rw"))rClose()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")rClose()});
+const ctd=$("#ctd");
+$("#cub").onclick=()=>ctd.showModal();
+$("#ctx").onclick=()=>ctd.close();
+ctd.addEventListener("click",e=>{if(e.target===ctd)ctd.close()});
+render();
+</script>
+</body>
+</html>
