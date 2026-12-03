@@ -247,7 +247,7 @@ const imgU=f=>/^https?:/.test(f)?f:IMG_BASE+f;
 const IMG=Object.fromEntries(Object.entries(IMG_FILES).map(([k,v])=>[k,v.map(imgU)]));
 document.documentElement.style.setProperty("--hero",`url("${imgU("https://i.ibb.co/qwyRxBY/IMG-6414.jpg")}")`);
 document.querySelectorAll("[data-i]").forEach(e=>{e.src=imgU(e.dataset.i)});
-const QR_SRC="https://i.ibb.co/JWBTP32F/S-44646447.jpg"; /* ตรวจสอบ: เปลี่ยนเป็นรูป QR รับเงินของ Nara Mountain */
+const QR_SRC="https://i.ibb.co/LD63YLMq/4898.jpg"; /* ตรวจสอบ: เปลี่ยนเป็นรูป QR รับเงินของ Nara Mountain */
 const LINE_URL="https://lin.ee/yzUADVs";
 const FB_URL="https://www.facebook.com/profile.php?id=61551488679204";
 const MAP_URL="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("Nara Mountain KhaoYai 111/2 ตำบลหมูสี อำเภอปากช่อง นครราชสีมา 30130"); /* เปลี่ยนเป็นลิงก์ปักหมุดของรีสอร์ท */
